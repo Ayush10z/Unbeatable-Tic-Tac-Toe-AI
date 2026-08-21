@@ -67,6 +67,8 @@ The game uses an 800×600 Pygame window and a 3×3 board.
 
 The AI evaluates every available move using Minimax and chooses the move with the highest score. This allows the computer to play optimally rather than making random moves.
 
+More infomation :- https://www.geeksforgeeks.org/artificial-intelligence/mini-max-algorithm-in-artificial-intelligence/
+
 ## Future Improvements
 
 Possible extensions include:
